@@ -13,6 +13,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * Eastside Ballas Gang
 * Grove Street Family
 * Elysian Island Workers
+* Hill Valley Church
 
 Reputation Statuses:
 

@@ -21,15 +21,15 @@ Reputation Statuses:
 
 1-19 : Neutral
 
-20-44 : Known
+20-94 : Known
 
-45-89 : Liked
+95-189 : Liked
 
-90-159 : Friendly
+190-399 : Friendly
 
-160-299 : Respected
+400-699 : Respected
 
-300+ : Allied
+700+ : Allied
 
 ---- 
 
@@ -37,9 +37,9 @@ Negative Reputation Statuses
 
 Below -10 : Disliked
 
-Below -30 : Hated
+Below -50 : Hated
 
-Below -100 : Hostile
+Below -120 : Hostile
 
 
 

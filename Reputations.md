@@ -14,6 +14,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * Grove Street Family
 * Elysian Island Workers
 * Hill Valley Church
+* El Burro Scrappers
 
 Reputation Statuses:
 

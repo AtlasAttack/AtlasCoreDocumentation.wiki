@@ -15,6 +15,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * Elysian Island Workers
 * Hill Valley Church
 * Torres Cartel
+* The Collective
 
 Reputation Statuses:
 

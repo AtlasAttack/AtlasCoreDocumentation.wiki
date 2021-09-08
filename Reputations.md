@@ -16,6 +16,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * Hill Valley Church
 * Torres Cartel
 * The Collective
+* Los Santos Underground
 
 Reputation Statuses:
 

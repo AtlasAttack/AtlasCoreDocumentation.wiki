@@ -17,6 +17,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * Torres Cartel
 * The Collective
 * Los Santos Underground
+* Law Enforcement
 
 Reputation Statuses:
 

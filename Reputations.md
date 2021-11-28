@@ -18,6 +18,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * The Collective
 * Los Santos Underground
 * Law Enforcement
+* The Syndicate
 
 Reputation Statuses:
 

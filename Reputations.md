@@ -19,6 +19,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * Los Santos Underground
 * Law Enforcement
 * The Syndicate
+* The Diamond Casino
 
 Reputation Statuses:
 

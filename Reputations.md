@@ -20,6 +20,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * Law Enforcement
 * The Syndicate
 * The Diamond Casino
+* The Epsilon Society
 
 Reputation Statuses:
 

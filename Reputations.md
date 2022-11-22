@@ -21,6 +21,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * The Syndicate
 * The Diamond Casino
 * The Epsilon Society
+* The Incarcerated
 
 Reputation Statuses:
 

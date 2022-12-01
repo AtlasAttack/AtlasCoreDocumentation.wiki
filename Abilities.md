@@ -11,4 +11,4 @@ Example:
 
 When creating the ability, you'll need to specify the information above including the name, description, cooldown, and whether or not that ability is a 'default' ability, meaning players have the ability unlocked by default. You'll also provide an on-use callback function, and you can optionally provide a validation function which will allow the ability to be used only when it returns true.
 
-In the example above, the Inspire ability will call the InspireUsed function when used, and will only allow the ability to be used if the player's charisma is 6 or higher. By convention, any ability requirements should be stated in the description using orange text.
+In the example above, the Inspire ability will call the `InspireUsed` function when used, and will only allow the ability to be used if the player's charisma is 6 or higher. By convention, any ability requirements should be stated in the description using orange text.

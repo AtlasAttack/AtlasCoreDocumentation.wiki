@@ -22,6 +22,7 @@ Current Reputation Names [CASE SENSITIVE!]:
 * The Diamond Casino
 * The Epsilon Society
 * The Incarcerated
+* August Society
 
 Reputation Statuses:
 

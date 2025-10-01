@@ -7,7 +7,7 @@ You can create a simple waypoint with the code below:
 `new WaypointMarker("DEFEND", new Vector3(1, 2, 3));`
 
 Visual Example:
-<img width="1482" height="736" alt="image" src="https://github.com/user-attachments/assets/80ddc14a-5fa1-4b74-9271-f4aff7df185e" />
+<img width="715" height="469" alt="image" src="https://github.com/user-attachments/assets/641a80c8-be7b-42d6-b986-93ccbe5f81cd" />
 
 
 You can optionally provide a GPSMarker class object to show a GPS route on the map to the waypoint objective. You can also reduce the render distance of the Waypoint marker if you only want the marker to show when the player is close to that point.

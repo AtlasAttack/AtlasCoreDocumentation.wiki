@@ -32,13 +32,13 @@ Reputation Statuses:
 
 20-94 : Known
 
-95-189 : Liked
+95-199 : Liked
 
-190-399 : Friendly
+200-749: Friendly
 
-400-699 : Respected
+750-1499: Respected
 
-700+ : Allied
+1500+ : Allied
 
 ---- 
 
